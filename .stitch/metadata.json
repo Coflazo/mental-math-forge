@@ -1,0 +1,16 @@
+{
+  "projectId": "14776269302641574994",
+  "title": "Mental Math Forge",
+  "designSystem": {
+    "name": "assets/7725906812455755197",
+    "displayName": "Mental Math Forge Minimal"
+  },
+  "screens": [
+    {
+      "id": "9d4c1555509e4cfe8dd0bb825cbc8162",
+      "title": "Dashboard",
+      "deviceType": "DESKTOP",
+      "localHtml": ".stitch/designs/dashboard.html"
+    }
+  ]
+}
